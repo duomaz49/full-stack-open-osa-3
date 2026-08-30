@@ -36,7 +36,7 @@ const App = () => {
     if (isIncluded(newPerson.name)) {
       if (
         window.confirm(
-          `${newPerson.name} is already in the phonebook, replace the old number with new one?`
+          `${newPerson.name} is already in the phonebook, replace the old number with new one? OR DONT :D`
         )
       ) {
         const updatePerson = persons.find((p) => p.name === newPerson.name);
