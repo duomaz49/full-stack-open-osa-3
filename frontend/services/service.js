@@ -10,7 +10,7 @@ const getPersonsFromDb = (setMessage) => {
         return res.data;
       }
     })
-    .catch((e) => {
+    .catch(() => {
       setMessage({
         message: `Error getting data from server`,
         isSuccess: false,
@@ -68,7 +68,7 @@ const updatePersonOnDb = (updatePerson, id, setMessage) => {
         return res.data;
       }
     })
-    .catch((e) => {
+    .catch(() => {
       setMessage({
         message: `Error updating '${updatePerson.name}`,
         isSuccess: false,
@@ -94,9 +94,9 @@ const deletePersonOnDb = (id, name, setMessage) => {
         return res.data;
       }
     })
-    .catch((e) => {
+    .catch(() => {
       setMessage({
-        message: `Error deleting '${newPerson.name}`,
+        message: `Error deleting '${name}'`,
         isSuccess: false,
       });
       setTimeout(() => {
